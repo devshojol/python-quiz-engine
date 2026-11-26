@@ -1,0 +1,197 @@
+[
+  {
+    "id": 1,
+    "category": "Python Basics",
+    "question": "What is the output of print(2 ** 3)?",
+    "options": {
+      "A": "6",
+      "B": "8",
+      "C": "9",
+      "D": "5"
+    },
+    "answer": "B",
+    "explanation": "The ** operator performs exponentiation. 2 ** 3 means 2 multiplied by itself three times."
+  },
+  {
+    "id": 2,
+    "category": "Python Basics",
+    "question": "Which data type stores True or False?",
+    "options": {
+      "A": "str",
+      "B": "int",
+      "C": "bool",
+      "D": "float"
+    },
+    "answer": "C",
+    "explanation": "The bool data type represents Boolean values: True and False."
+  },
+  {
+    "id": 3,
+    "category": "Python Basics",
+    "question": "What is the output of print(10 // 3)?",
+    "options": {
+      "A": "3.33",
+      "B": "3",
+      "C": "1",
+      "D": "4"
+    },
+    "answer": "B",
+    "explanation": "The // operator performs floor division. 10 // 3 returns 3."
+  },
+  {
+    "id": 4,
+    "category": "Data Structures",
+    "question": "Which Python data type is immutable?",
+    "options": {
+      "A": "list",
+      "B": "dict",
+      "C": "set",
+      "D": "tuple"
+    },
+    "answer": "D",
+    "explanation": "A tuple is immutable, meaning its elements cannot be changed after creation."
+  },
+  {
+    "id": 5,
+    "category": "Data Structures",
+    "question": "What is the output of len([10, 20, 30, 40])?",
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "40",
+      "D": "10"
+    },
+    "answer": "B",
+    "explanation": "The len() function returns the number of items in a collection."
+  },
+  {
+    "id": 6,
+    "category": "Data Structures",
+    "question": "Which data structure stores key-value pairs?",
+    "options": {
+      "A": "list",
+      "B": "tuple",
+      "C": "dictionary",
+      "D": "set"
+    },
+    "answer": "C",
+    "explanation": "A dictionary stores data as key-value pairs."
+  },
+  {
+    "id": 7,
+    "category": "Loops",
+    "question": "How many times does this loop execute? for i in range(5):",
+    "options": {
+      "A": "4",
+      "B": "5",
+      "C": "6",
+      "D": "Infinite"
+    },
+    "answer": "B",
+    "explanation": "range(5) generates 0, 1, 2, 3, and 4, so the loop executes five times."
+  },
+  {
+    "id": 8,
+    "category": "Loops",
+    "question": "Which keyword immediately terminates a loop?",
+    "options": {
+      "A": "stop",
+      "B": "return",
+      "C": "break",
+      "D": "continue"
+    },
+    "answer": "C",
+    "explanation": "The break statement immediately exits the nearest enclosing loop."
+  },
+  {
+    "id": 9,
+    "category": "Functions",
+    "question": "Which keyword is used to define a function?",
+    "options": {
+      "A": "function",
+      "B": "def",
+      "C": "func",
+      "D": "define"
+    },
+    "answer": "B",
+    "explanation": "The def keyword defines a function in Python."
+  },
+  {
+    "id": 10,
+    "category": "Functions",
+    "question": "What does a function return if it has no return statement?",
+    "options": {
+      "A": "0",
+      "B": "False",
+      "C": "None",
+      "D": "An empty string"
+    },
+    "answer": "C",
+    "explanation": "A Python function returns None by default if it does not explicitly return a value."
+  },
+  {
+    "id": 11,
+    "category": "Functions",
+    "question": "What is the output of print(sum([1, 2, 3]))?",
+    "options": {
+      "A": "5",
+      "B": "6",
+      "C": "123",
+      "D": "Error"
+    },
+    "answer": "B",
+    "explanation": "The sum() function adds the values in the list: 1 + 2 + 3 = 6."
+  },
+  {
+    "id": 12,
+    "category": "OOP",
+    "question": "Which keyword is used to create a class?",
+    "options": {
+      "A": "object",
+      "B": "def",
+      "C": "class",
+      "D": "new"
+    },
+    "answer": "C",
+    "explanation": "The class keyword defines a class in Python."
+  },
+  {
+    "id": 13,
+    "category": "OOP",
+    "question": "What is the purpose of __init__()?",
+    "options": {
+      "A": "To delete an object",
+      "B": "To initialize an object",
+      "C": "To import a module",
+      "D": "To end a program"
+    },
+    "answer": "B",
+    "explanation": "__init__() initializes an object's attributes when an instance is created."
+  },
+  {
+    "id": 14,
+    "category": "File Handling",
+    "question": "Which file mode opens a file for writing and replaces existing content?",
+    "options": {
+      "A": "r",
+      "B": "a",
+      "C": "w",
+      "D": "x"
+    },
+    "answer": "C",
+    "explanation": "The w mode opens a file for writing and truncates existing content."
+  },
+  {
+    "id": 15,
+    "category": "File Handling",
+    "question": "Which Python module is commonly used to work with JSON data?",
+    "options": {
+      "A": "csv",
+      "B": "json",
+      "C": "math",
+      "D": "random"
+    },
+    "answer": "B",
+    "explanation": "The json module provides functions to encode and decode JSON data."
+  }
+]
